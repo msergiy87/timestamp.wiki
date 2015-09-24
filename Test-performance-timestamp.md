@@ -21,7 +21,9 @@ vegeta v5.8.1
 Навіть при 25000 запитах в секунду mginx - http_perl_module забезпечила результат 12.58%, при тому, що вичерпалася вся оперативна пам'ять.
 
 Вважаємо, що якщо до моделі nginx-perl додати ще HAProxy з кількома серверами + DNS RoundRobin то можна буде обробляти і більше запитів.
-=======================================================================
+
+
+
 
 Конфіги:
 
@@ -37,14 +39,21 @@ uwsgi --socket mysite.sock --wsgi-file time.py
 /etc/nginx/nginx.conf
 /etc/nginx/sites-available/mysite_nginx.conf
 /home/sergiy/uwsgi-tutorial/mysite/time.py
-======================================================
+
+
+
+
+
 http://192.168.0.212/cgi-bin/example-bash.sh
 
 apache 2.4.7
 
 /var/www/html/cgi-bin/example-bash.sh
 /etc/apache2/sites-available/000-default.conf
-========================================================
+
+
+
+
 http://192.168.0.212:8080/time.php
 
 FPM
@@ -55,7 +64,8 @@ PHP 5.5.9
 /etc/nginx/sites-available/default
 /usr/share/nginx/html/time.php
 
-=====================================================
+
+
 http://192.168.0.212/time.php
 
 apache 2.4.7
@@ -63,7 +73,8 @@ PHP 5.5.9
 
 /var/www/html/time.php
 
-=====================================================
+
+
 http://192.168.0.108/timestamp
 
 nginx 1.9.4
